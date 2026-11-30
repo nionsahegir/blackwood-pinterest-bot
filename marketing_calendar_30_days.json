@@ -254,8 +254,8 @@
     "scheduled_time": "02:00 PM",
     "scheduled_time_24h": "14:00",
     "tagged_topics": "Christmas Gifts, Stocking Stuffers, Kids Coloring, Paint by Number",
-    "posted": null,
-    "posted_at": null
+    "posted": true,
+    "posted_at": "2026-11-30T08:31:39.293065"
   },
   {
     "book_title": "Magical Paint by Number Coloring Book for Kids & Teens",
@@ -382,8 +382,8 @@
     "scheduled_time": "02:00 PM",
     "scheduled_time_24h": "14:00",
     "tagged_topics": "Paint by Number, Adult Coloring, Movies, Christmas Gifts",
-    "posted": null,
-    "posted_at": null
+    "posted": true,
+    "posted_at": "2026-11-30T08:32:20.949853"
   },
   {
     "book_title": "The Grand Lottery Murders Unsolved Cold Case Dossier",
