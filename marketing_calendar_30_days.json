@@ -430,8 +430,8 @@
     "scheduled_time": "02:00 PM",
     "scheduled_time_24h": "14:00",
     "tagged_topics": "Adult Coloring, Christmas Crafts, Stained Glass, Art Therapy",
-    "posted": null,
-    "posted_at": null
+    "posted": true,
+    "posted_at": "2026-12-01T02:50:10.936594"
   },
   {
     "book_title": "The Penthouse Syndicate Murder Mystery Dossier PDF",
