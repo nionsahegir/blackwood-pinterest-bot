@@ -446,8 +446,8 @@
     "scheduled_time": "06:30 PM",
     "scheduled_time_24h": "18:30",
     "tagged_topics": "Cold Case, Murder Mystery, True Crime, Detective Games",
-    "posted": null,
-    "posted_at": null
+    "posted": true,
+    "posted_at": "2026-12-01T06:00:03.423575"
   },
   {
     "book_title": "The Grand Lottery Murders Date Night Dossier",
