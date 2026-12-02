@@ -20,6 +20,9 @@ STATE_FILE = os.path.join(BASE_DIR, "state.json")
 # Map calendar board names to exact boards existing in the user's Pinterest account
 BOARD_MAPPING = {
     "Printable Coloring & Art Books": "Paint by number",
+    "Christmas Paint by Number & Procreate Coloring": "Christmas Paint by Number & Procreate Coloring",
+    "Adult Paint by Number & Vintage Coloring Books": "Adult Paint by Number & Vintage Coloring Books",
+    "Spooky & Gothic Coloring Pages": "Spooky & Gothic Coloring Pages",
     "Cold Case & Murder Mystery Files": "True Crime & Cold Case Files",
     "Interactive Mystery Books": "Interactive Mystery Books",
     "Gifts for Mystery Lovers & True Crime Fans": "Gifts for Mystery Lovers & True Crime Fans",
@@ -67,8 +70,8 @@ def post_due_pins():
         print(f"✅ No pending scheduled pins due right now (Current time: {today_str} {now_time_str} BST)!")
         return
 
-    # Cap to max 3 pins per execution to ensure smooth runs
-    due_pins = due_pins[:3]
+    # Cap to max 2 pins per execution (safe 1-2 pins/day cadence)
+    due_pins = due_pins[:2]
     print(f"🚀 Found {len(due_pins)} scheduled pin(s) ready to publish for {today_str} ({now_time_str} BST)...")
 
     with sync_playwright() as p:
