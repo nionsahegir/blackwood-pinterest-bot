@@ -494,8 +494,8 @@
     "scheduled_time": "06:30 PM",
     "scheduled_time_24h": "18:30",
     "tagged_topics": "Cold Case, Murder Mystery, Vintage Mystery, True Crime",
-    "posted": null,
-    "posted_at": null
+    "posted": true,
+    "posted_at": "2026-12-02T08:31:51.530898"
   },
   {
     "book_title": "The Ivory Gate Murders Couples Challenge",
