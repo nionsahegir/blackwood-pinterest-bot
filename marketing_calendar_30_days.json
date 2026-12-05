@@ -302,8 +302,8 @@
     "scheduled_time": "02:00 PM",
     "scheduled_time_24h": "14:00",
     "tagged_topics": "Christmas Crafts, Paint by Number, Adult Coloring, Holiday Ideas",
-    "posted": null,
-    "posted_at": null
+    "posted": true,
+    "posted_at": "2026-12-05T21:45:09.320871"
   },
   {
     "book_title": "Retro Christmas Cartoon Color by Number Book",
