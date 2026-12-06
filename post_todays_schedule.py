@@ -20,9 +20,9 @@ STATE_FILE = os.path.join(BASE_DIR, "state.json")
 # Map calendar board names to exact boards existing in the user's Pinterest account
 BOARD_MAPPING = {
     "Printable Coloring & Art Books": "Paint by number",
-    "Christmas Paint by Number & Procreate Coloring": "Christmas Paint by Number & Procreate Coloring",
-    "Adult Paint by Number & Vintage Coloring Books": "Adult Paint by Number & Vintage Coloring Books",
-    "Spooky & Gothic Coloring Pages": "Spooky & Gothic Coloring Pages",
+    "Christmas Paint by Number & Procreate Coloring": "Paint by number",
+    "Adult Paint by Number & Vintage Coloring Books": "Paint by number",
+    "Spooky & Gothic Coloring Pages": "Paint by number",
     "Cold Case & Murder Mystery Files": "True Crime & Cold Case Files",
     "Interactive Mystery Books": "Interactive Mystery Books",
     "Gifts for Mystery Lovers & True Crime Fans": "Gifts for Mystery Lovers & True Crime Fans",
