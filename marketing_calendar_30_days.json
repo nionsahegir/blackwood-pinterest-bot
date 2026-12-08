@@ -302,8 +302,8 @@
     "scheduled_time": "08:00 PM",
     "scheduled_time_24h": "20:00",
     "tagged_topics": "Christmas Crafts, Retro Art, Paint by Number, Adult Coloring",
-    "posted": null,
-    "posted_at": null
+    "posted": true,
+    "posted_at": "2026-12-08T03:23:10.460797"
   },
   {
     "book_title": "Printable Holiday Movie Night Paint by Number Book",
