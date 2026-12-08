@@ -318,8 +318,8 @@
     "scheduled_time": "02:00 PM",
     "scheduled_time_24h": "14:00",
     "tagged_topics": "Christmas Crafts, Paint by Number, Adult Coloring, Holiday Ideas",
-    "posted": null,
-    "posted_at": null
+    "posted": true,
+    "posted_at": "2026-12-08T19:53:41.245278"
   },
   {
     "book_title": "Printable Christmas Paint by Number Book (40 Santa Scenes)",
