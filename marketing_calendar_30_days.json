@@ -846,8 +846,8 @@
     "scheduled_time": "08:00 PM",
     "scheduled_time_24h": "20:00",
     "tagged_topics": "Christmas Crafts, Color by Number, Adult Coloring, Retro Art",
-    "posted": null,
-    "posted_at": null
+    "posted": true,
+    "posted_at": "2027-01-01T08:31:47.867609"
   },
   {
     "book_title": "Holiday Movie Night Color by Number Book | Christmas Coloring PDF",
